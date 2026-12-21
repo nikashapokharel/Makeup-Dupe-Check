@@ -8,9 +8,9 @@ It's easy to buy a blush, then find an almost identical one at home. makeup-dupe
 
 Planned features (version 1)
 
-[ ] Compare two colors and score how different they look (CIEDE2000)
-[ ] Save your blushes from a single swatch photo
-[ ] Check a new shade and see the closest one you own
+1. Compare two colors and score how different they look (CIEDE2000)
+2. Save your blushes from a single swatch photo
+3. Check a new shade and see the closest one you own
 
 Tech stack
 Now: Python, pytest
