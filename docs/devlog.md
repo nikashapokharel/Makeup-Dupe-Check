@@ -35,3 +35,19 @@
 
 - **Next Step**:
     - Convert RGB to Lab, which is closer to how human eyes see color.
+
+## **Dec 22**: Converting RGB to LAB 
+
+- **Goal**: Add a function that takes a color as red, green and blue numbers and gives back the same color as L, a and b.
+
+- **Why do this**:
+    - In RGB, two pairs of colors can be the same "number distance" apart, yet one pair looks nearly identical and the other clearly different. Our eyes are more sensitive to some changes than others, and RGB ignores that. Lab was designed around human vision, so a small difference in numbers much more often means a small difference to your eye.
+
+- **What I did**:
+    - Created an rgb_to_lab() function that takes (red, green, blue).
+    - Used sRGBColor and convert_color() from the colormath2 library to convert it to LabColor.
+
+- **What I learned**:
+    - Lab uses L for lightness, a for green to red, and b for blue to yellow.
+    - is_upscaled=True tells the library my values go from 0 to 255.
+    
