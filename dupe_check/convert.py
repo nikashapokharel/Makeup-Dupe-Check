@@ -1,3 +1,6 @@
+from colormath2.color_objects import sRGBColor, LabColor
+from colormath2.color_conversions import convert_color
+
 def hex_to_rgb(hex_code):
     #remove hashtag
     text = hex_code.removeprefix("#")
@@ -10,3 +13,11 @@ def hex_to_rgb(hex_code):
     blue = int(text[4:6], 16)
     #return all three
     return red, green, blue
+
+def rgb_to_lab(rgb):
+    #Turn (red, green, blue) into a Lab color
+    red, green, blue = rgb
+    color = sRGBColor(red, green, blue, is_upscaled=True)
+    #convert `color` to LabColor and return it
+    result = convert_color(color, LabColor)
+    return result
