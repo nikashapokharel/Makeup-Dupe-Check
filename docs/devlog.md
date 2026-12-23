@@ -51,3 +51,19 @@
     - Lab uses L for lightness, a for green to red, and b for blue to yellow.
     - is_upscaled=True tells the library my values go from 0 to 255.
     
+## **Dec 22**: Check how similar two shades are
+
+- **Goal**: Add a function that calculates shade distance i.e. how much two shades differ.
+
+- **Why do this**:
+    - This is the heart of the app. It will help us check similarity/difference between shades.
+
+- **What I did**:
+    - Used the colormath2 library to import the delta_e_cie2000 function. 
+    - Added a function that takes two hex colors as input.
+    - Used our previous functions to convert hex to rgb then rgb to lab.
+    - Calculated the shade distance using the delta_e_cie2000 function and return it.
+
+- **What I learned**:
+    - In the delta_e_cie2000 function, Delta E (ΔE) means "how different two colors are", and CIE 2000 (CIEDE2000) is the formula. It takes two Lab colors and it returns one number. 
+    - 0 is identical, around 1 to 2 is hard to tell apart, and 10 or more is clearly different. 
