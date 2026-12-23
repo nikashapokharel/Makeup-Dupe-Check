@@ -67,3 +67,5 @@
 - **What I learned**:
     - In the delta_e_cie2000 function, Delta E (ΔE) means "how different two colors are", and CIE 2000 (CIEDE2000) is the formula. It takes two Lab colors and it returns one number. 
     - 0 is identical, around 1 to 2 is hard to tell apart, and 10 or more is clearly different. 
+
+
