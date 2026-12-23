@@ -56,7 +56,7 @@
 - **Goal**: Add a function that calculates shade distance i.e. how much two shades differ.
 
 - **Why do this**:
-    - This is the heart of the app. It will help us check similarity/difference between shades.
+    - It will help us check similarity/difference between shades.
 
 - **What I did**:
     - Used the colormath2 library to import the delta_e_cie2000 function. 
@@ -84,3 +84,19 @@
 - **What I learned**:
     - A for loop is fine here because every shade has to be checked at least once.
     - If the stash is empty, the loop never runs and the function returns None.
+
+## **Dec 23**: Return the closest shade match and a verdict given a hex shade
+- **Goal**: Add a main function that uses all of our previous functions to return a verdict on the new shade
+
+- **Why do this**:
+    - This is the heart of the app. The shopper will enter a new shade and our main returns the verdict
+
+- **What I did**:
+    - Found the closest shade using the closest_shade() method.
+    - Got the distance between it and new_hex using shade_difference()
+    - Got the verdict for that distance using verdict() method.
+    - Printed out the closest shade owned and shade verdict. 
+
+- **What I learned**:
+    - Defining a function doesn't run it. I have to call main().
+    - My personal stash file goes in .gitignore so it isn't uploaded.
