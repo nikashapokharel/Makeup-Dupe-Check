@@ -14,3 +14,7 @@ def test_white_is_lightest():
     lab = rgb_to_lab((255, 255, 255))
     assert lab.lab_l == pytest.approx(100, abs=0.1)
 
+def test_black_is_darkest():
+    lab = rgb_to_lab((0, 0, 0))
+    assert lab.lab_l == pytest.approx(0, abs=0.1)
+
