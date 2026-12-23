@@ -1,17 +1,37 @@
 # Makeup-Dupe-Check
+
 Check whether a new makeup shade is too similar to one you already own.
 
-Status: early development. Color comparison comes first; the app comes later.
+## Features
+- Compares shades using CIEDE2000 color difference
+- Finds the closest shade in your stash
+- Answers "near dupe", "similar" or "different"
 
-Why
-It's easy to buy a blush, then find an almost identical one at home. makeup-dupe-check helps you catch that before you pay.
+## Setup
+```bash
+git clone https://github.com/nikashapokharel/Makeup-Dupe-Check
+cd Makeup-Dupe-Check
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
 
-Planned features (version 1)
+## Usage
+Create `my_stash.txt` with one hex code per line, then run:
 
-1. Compare two colors and score how different they look (CIEDE2000)
-2. Save your blushes from a single swatch photo
-3. Check a new shade and see the closest one you own
+```bash
+python -m dupe_check "#C4627A"
+# Closest you own: #D06751 (different)
+```
 
-Tech stack
-Now: Python, pytest
-Planned: FastAPI, PostgreSQL, React, Docker, GitHub Actions, AWS
+## Tests
+```bash
+python -m pytest
+```
+
+## Limitations
+Lighting and cameras change how shades look, and the verdict cutoffs are rough estimates.
+
+## Next
+- Pick colors from a swatch photo
+- A web app that works on a phone
