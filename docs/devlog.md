@@ -68,4 +68,19 @@
     - In the delta_e_cie2000 function, Delta E (ΔE) means "how different two colors are", and CIE 2000 (CIEDE2000) is the formula. It takes two Lab colors and it returns one number. 
     - 0 is identical, around 1 to 2 is hard to tell apart, and 10 or more is clearly different. 
 
+## **Dec 23**: Compare new shade to what I already own
 
+- **Goal**: Add a function that compares new shade to what is already owned and returns closest shade.
+
+- **Why do this**:
+    - Getting the closest shade will help us determine whether the new shade is worth buying or not.
+
+- **What I did**:
+    - Initialized two variables called best_shade and best_score which are None and infinite respectively.
+    - Used a loop that goes through all the owned shades in my stash. 
+    - Compared all values and replace the best score if the shade distance is lower. 
+    - Return the closest shade.
+
+- **What I learned**:
+    - A for loop is fine here because every shade has to be checked at least once.
+    - If the stash is empty, the loop never runs and the function returns None.
